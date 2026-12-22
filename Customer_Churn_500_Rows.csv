@@ -1,0 +1,501 @@
+Customer_ID,Age,Gender,City,Tenure_Months,Contract_Type,Internet_Type,Monthly_Charges,Support_Tickets,Late_Payments_6M,Payment_Method,Auto_Pay,Churn
+SUB0001,28,Female,Delhi,65,Monthly,DSL,485.69,1,0,Credit Card,Yes,Yes
+SUB0002,32,Female,Gurugram,30,Monthly,DSL,1424.37,1,1,Credit Card,No,No
+SUB0003,39,Male,Hyderabad,70,Monthly,Wireless,1290.62,1,3,Credit Card,No,No
+SUB0004,25,Female,Delhi,42,Monthly,Fiber,1951.89,0,1,Debit Card,No,No
+SUB0005,60,Female,Delhi,28,Annual,Wireless,1321.13,2,1,UPI,No,No
+SUB0006,54,Male,Delhi,1,Quarterly,Fiber,1055.4,4,1,Credit Card,Yes,Yes
+SUB0007,26,Female,Noida,44,Annual,Fiber,874.64,4,2,Credit Card,Yes,Yes
+SUB0008,26,Female,Lucknow,47,Monthly,Fiber,910.92,4,1,Credit Card,No,Yes
+SUB0009,19,Male,Hyderabad,70,Annual,Wireless,2340.27,0,0,Credit Card,Yes,No
+SUB0010,68,Male,Hyderabad,52,Annual,Fiber,662.17,2,1,Credit Card,No,No
+SUB0011,41,Male,Gurugram,3,Monthly,Wireless,2472.99,1,0,Credit Card,Yes,No
+SUB0012,52,Male,Pune,41,Annual,Wireless,1018.22,2,0,Bank Transfer,Yes,No
+SUB0013,25,Male,Hyderabad,54,Monthly,Wireless,493.46,2,0,Debit Card,Yes,Yes
+SUB0014,30,Female,Mumbai,36,Quarterly,Fiber,846.12,2,3,Debit Card,No,No
+SUB0015,46,Male,Hyderabad,31,Annual,Fiber,427.51,0,3,Credit Card,No,No
+SUB0016,29,Male,Mumbai,59,Monthly,Fiber,2037.07,0,0,Bank Transfer,No,No
+SUB0017,50,Female,Gurugram,45,Quarterly,Wireless,1426.62,0,2,UPI,Yes,No
+SUB0018,66,Male,Pune,50,Monthly,Fiber,1040.37,3,1,Debit Card,Yes,No
+SUB0019,34,Female,Lucknow,34,Monthly,DSL,1755.51,3,0,UPI,Yes,Yes
+SUB0020,50,Male,Hyderabad,21,Monthly,DSL,1686.42,3,2,Bank Transfer,Yes,No
+SUB0021,66,Male,Mumbai,38,Monthly,Wireless,2366.72,0,2,Credit Card,Yes,Yes
+SUB0022,65,Male,Pune,70,Monthly,DSL,2413.77,3,2,Credit Card,Yes,No
+SUB0023,18,Female,Lucknow,44,Quarterly,DSL,1796.5,2,2,UPI,Yes,No
+SUB0024,23,Male,Hyderabad,51,Monthly,Wireless,2098.2,1,0,Bank Transfer,Yes,No
+SUB0025,70,Male,Mumbai,9,Monthly,Wireless,2042.34,5,2,Credit Card,No,Yes
+SUB0026,67,Female,Noida,72,Quarterly,DSL,1379.87,2,0,Credit Card,No,No
+SUB0027,35,Female,Lucknow,18,Monthly,DSL,1848.81,1,1,Bank Transfer,Yes,Yes
+SUB0028,45,Male,Lucknow,70,Monthly,DSL,471.17,0,0,UPI,Yes,No
+SUB0029,48,Female,Delhi,33,Annual,Wireless,1966.65,3,4,Credit Card,No,Yes
+SUB0030,53,Male,Delhi,67,Annual,DSL,2415.03,1,1,UPI,No,Yes
+SUB0031,57,Male,Delhi,65,Monthly,DSL,485.94,2,0,UPI,No,No
+SUB0032,37,Female,Gurugram,55,Monthly,Wireless,2138.45,0,3,UPI,Yes,Yes
+SUB0033,65,Male,Noida,66,Annual,Wireless,2351.56,0,4,UPI,Yes,No
+SUB0034,21,Female,Lucknow,44,Annual,DSL,796.62,2,3,Bank Transfer,No,No
+SUB0035,19,Male,Lucknow,62,Monthly,Fiber,1453.58,0,1,Credit Card,Yes,No
+SUB0036,68,Male,Noida,13,Monthly,Fiber,2340.29,1,0,Bank Transfer,Yes,No
+SUB0037,27,Female,Hyderabad,6,Monthly,DSL,2411.5,6,3,Credit Card,No,Yes
+SUB0038,70,Male,Delhi,40,Quarterly,Wireless,580.34,0,1,Bank Transfer,Yes,Yes
+SUB0039,33,Male,Hyderabad,59,Annual,Wireless,1066.81,1,1,UPI,No,No
+SUB0040,37,Male,Gurugram,56,Quarterly,Wireless,1834.92,4,1,UPI,No,No
+SUB0041,19,Female,Delhi,39,Monthly,Fiber,786.43,2,1,UPI,Yes,Yes
+SUB0042,68,Male,Gurugram,38,Quarterly,DSL,1013.5,3,0,Bank Transfer,No,No
+SUB0043,37,Male,Hyderabad,44,Annual,Wireless,350.24,2,0,Debit Card,Yes,No
+SUB0044,26,Female,Lucknow,63,Monthly,Wireless,636.75,1,3,Debit Card,No,No
+SUB0045,43,Male,Delhi,61,Annual,Fiber,1536.12,0,1,Bank Transfer,No,Yes
+SUB0046,26,Female,Hyderabad,8,Monthly,Wireless,1735.8,1,1,Credit Card,No,No
+SUB0047,59,Male,Gurugram,43,Monthly,Fiber,1726.61,1,3,Debit Card,Yes,No
+SUB0048,21,Female,Mumbai,28,Quarterly,Fiber,2011.39,2,1,Debit Card,No,No
+SUB0049,44,Male,Delhi,58,Monthly,Wireless,1212.62,0,0,Debit Card,No,No
+SUB0050,38,Female,Lucknow,37,Annual,Wireless,900.68,2,2,Debit Card,No,Yes
+SUB0051,19,Female,Hyderabad,72,Monthly,Wireless,333.28,3,0,Credit Card,Yes,Yes
+SUB0052,20,Male,Pune,32,Monthly,DSL,753.59,1,4,UPI,Yes,Yes
+SUB0053,45,Male,Hyderabad,49,Monthly,DSL,986.25,1,4,UPI,No,Yes
+SUB0054,38,Male,Lucknow,8,Monthly,DSL,691.06,3,2,Debit Card,Yes,No
+SUB0055,24,Male,Noida,68,Monthly,DSL,343.32,1,0,Debit Card,Yes,No
+SUB0056,25,Female,Noida,12,Quarterly,DSL,645.38,1,2,Debit Card,No,No
+SUB0057,60,Male,Delhi,28,Monthly,Fiber,1764.42,3,2,Debit Card,No,No
+SUB0058,56,Female,Mumbai,61,Monthly,Wireless,1684.09,1,1,UPI,No,No
+SUB0059,50,Female,Mumbai,70,Quarterly,DSL,2357.5,4,2,Credit Card,Yes,No
+SUB0060,62,Male,Delhi,35,Monthly,DSL,2054.97,1,3,Credit Card,Yes,No
+SUB0061,21,Male,Pune,35,Quarterly,Wireless,1548.06,1,2,Bank Transfer,Yes,No
+SUB0062,54,Female,Delhi,4,Monthly,DSL,601.62,2,2,Debit Card,Yes,No
+SUB0063,57,Female,Hyderabad,71,Monthly,DSL,1539.96,0,1,Debit Card,No,No
+SUB0064,28,Male,Pune,2,Quarterly,Fiber,434.51,0,0,Debit Card,Yes,Yes
+SUB0065,46,Female,Hyderabad,2,Annual,Fiber,1246.95,2,1,Credit Card,Yes,No
+SUB0066,58,Female,Delhi,35,Annual,DSL,1157.57,2,3,Bank Transfer,Yes,No
+SUB0067,49,Female,Lucknow,1,Monthly,DSL,1240.19,1,1,Debit Card,Yes,No
+SUB0068,31,Female,Mumbai,12,Monthly,Wireless,914.62,1,1,Bank Transfer,No,No
+SUB0069,53,Female,Lucknow,46,Quarterly,Wireless,1807.83,0,2,Debit Card,No,No
+SUB0070,58,Other,Pune,51,Quarterly,Wireless,2149.08,3,0,Debit Card,Yes,No
+SUB0071,18,Female,Pune,22,Quarterly,DSL,1989.74,3,0,UPI,Yes,No
+SUB0072,48,Male,Delhi,58,Quarterly,Fiber,1680.05,1,2,Debit Card,Yes,No
+SUB0073,44,Male,Pune,44,Annual,Wireless,1483.36,0,2,UPI,Yes,No
+SUB0074,37,Male,Mumbai,17,Monthly,Wireless,367.39,3,0,Debit Card,No,Yes
+SUB0075,20,Male,Hyderabad,52,Quarterly,DSL,1889.45,2,1,Debit Card,No,No
+SUB0076,22,Male,Pune,43,Monthly,Wireless,1497.96,1,0,Debit Card,Yes,No
+SUB0077,57,Male,Delhi,59,Monthly,Wireless,894.63,5,1,Credit Card,No,Yes
+SUB0078,61,Male,Lucknow,12,Quarterly,DSL,1020.25,1,2,UPI,Yes,Yes
+SUB0079,40,Male,Delhi,17,Monthly,Fiber,2357.33,0,0,Debit Card,Yes,No
+SUB0080,67,Male,Gurugram,22,Monthly,Fiber,1672.6,3,3,Debit Card,Yes,Yes
+SUB0081,67,Male,Noida,25,Annual,Wireless,1346.01,2,0,Credit Card,Yes,No
+SUB0082,53,Female,Lucknow,64,Annual,DSL,1665.03,1,0,Debit Card,Yes,No
+SUB0083,48,Male,Noida,53,Monthly,Fiber,1209.23,3,2,Bank Transfer,No,No
+SUB0084,69,Male,Hyderabad,40,Annual,Fiber,1333.4,1,1,Debit Card,No,No
+SUB0085,50,Female,Noida,39,Monthly,Wireless,937.68,3,1,UPI,Yes,Yes
+SUB0086,67,Male,Pune,64,Annual,Fiber,1266.68,5,2,Bank Transfer,No,No
+SUB0087,69,Female,Delhi,33,Monthly,Fiber,1807.3,3,0,Credit Card,Yes,No
+SUB0088,28,Female,Gurugram,17,Monthly,DSL,386.87,2,2,Debit Card,Yes,Yes
+SUB0089,53,Male,Pune,10,Monthly,DSL,2048.06,2,0,Bank Transfer,Yes,No
+SUB0090,56,Female,Pune,24,Monthly,Wireless,921.55,1,1,Credit Card,Yes,No
+SUB0091,61,Female,Lucknow,48,Monthly,Wireless,1800.63,4,0,Debit Card,Yes,No
+SUB0092,36,Female,Hyderabad,34,Monthly,DSL,1713,2,0,UPI,No,No
+SUB0093,63,Male,Mumbai,31,Quarterly,Fiber,1734.78,0,0,Bank Transfer,No,No
+SUB0094,43,Female,Gurugram,35,Monthly,Wireless,1636.88,2,1,UPI,Yes,Yes
+SUB0095,38,Male,Noida,71,Monthly,DSL,2409.02,3,0,Debit Card,No,Yes
+SUB0096,26,Male,Lucknow,72,Annual,Wireless,1417.36,1,1,Credit Card,Yes,No
+SUB0097,35,Male,Pune,12,Quarterly,DSL,1910.1,0,0,UPI,No,No
+SUB0098,69,Male,Lucknow,9,Annual,Fiber,1850.99,1,0,Credit Card,Yes,No
+SUB0099,55,Male,Mumbai,18,Monthly,Wireless,818.79,2,3,Bank Transfer,Yes,Yes
+SUB0100,56,Female,Mumbai,62,Monthly,Fiber,922.27,0,0,UPI,No,No
+SUB0101,65,Male,Hyderabad,34,Quarterly,Wireless,1231.84,4,0,Credit Card,Yes,Yes
+SUB0102,32,Male,Hyderabad,63,Quarterly,Wireless,909.94,2,1,UPI,Yes,No
+SUB0103,53,Female,Noida,47,Monthly,Fiber,1105.83,2,2,UPI,Yes,Yes
+SUB0104,37,Female,Mumbai,40,Annual,Wireless,1159.11,3,1,UPI,Yes,No
+SUB0105,62,Male,Noida,21,Quarterly,Fiber,1627.5,2,1,Debit Card,Yes,Yes
+SUB0106,40,Female,Hyderabad,25,Quarterly,DSL,782.76,1,2,Bank Transfer,Yes,No
+SUB0107,63,Male,Delhi,11,Monthly,DSL,2068.44,0,1,Debit Card,No,No
+SUB0108,57,Female,Hyderabad,38,Quarterly,DSL,1261.58,3,0,Bank Transfer,Yes,No
+SUB0109,58,Male,Lucknow,21,Monthly,DSL,1852.74,3,2,Debit Card,Yes,Yes
+SUB0110,67,Female,Delhi,22,Annual,DSL,478.17,0,2,Credit Card,Yes,No
+SUB0111,59,Male,Pune,3,Monthly,DSL,1332.92,1,0,Bank Transfer,No,No
+SUB0112,35,Female,Delhi,58,Monthly,Wireless,361.08,2,1,UPI,No,No
+SUB0113,45,Female,Gurugram,68,Monthly,Fiber,1786,2,1,Debit Card,Yes,No
+SUB0114,43,Female,Gurugram,36,Quarterly,Wireless,1055.16,3,0,UPI,Yes,No
+SUB0115,21,Male,Mumbai,39,Annual,Fiber,2387.36,1,3,Bank Transfer,Yes,Yes
+SUB0116,49,Male,Lucknow,67,Annual,Fiber,1012.07,2,0,UPI,Yes,No
+SUB0117,41,Male,Mumbai,37,Quarterly,Wireless,1539.37,2,1,UPI,Yes,Yes
+SUB0118,38,Female,Gurugram,45,Annual,Fiber,865.25,2,1,Credit Card,Yes,No
+SUB0119,23,Male,Delhi,31,Quarterly,Wireless,1663.25,2,1,Debit Card,No,No
+SUB0120,44,Female,Lucknow,38,Monthly,Fiber,1326.49,0,3,UPI,Yes,Yes
+SUB0121,48,Female,Gurugram,38,Quarterly,Fiber,1114.38,1,1,Credit Card,No,No
+SUB0122,23,Male,Mumbai,52,Monthly,Wireless,747.12,6,0,Credit Card,Yes,Yes
+SUB0123,51,Male,Delhi,44,Monthly,Fiber,544.35,3,0,Debit Card,Yes,No
+SUB0124,26,Male,Gurugram,37,Monthly,Wireless,562.73,2,0,Bank Transfer,No,No
+SUB0125,25,Female,Mumbai,6,Monthly,DSL,2496.89,2,1,Debit Card,No,Yes
+SUB0126,39,Female,Lucknow,66,Annual,Wireless,1206.08,1,1,Debit Card,Yes,No
+SUB0127,38,Male,Gurugram,64,Annual,Wireless,303.25,5,3,Credit Card,No,Yes
+SUB0128,66,Female,Mumbai,14,Monthly,Fiber,2395.44,2,1,Bank Transfer,Yes,Yes
+SUB0129,21,Female,Lucknow,22,Quarterly,Fiber,342.96,0,0,UPI,Yes,No
+SUB0130,36,Other,Gurugram,71,Monthly,DSL,1219.89,4,0,UPI,No,No
+SUB0131,56,Male,Gurugram,24,Monthly,Wireless,1877.45,1,1,UPI,No,No
+SUB0132,31,Female,Delhi,59,Monthly,Fiber,2311.12,1,1,Credit Card,Yes,Yes
+SUB0133,70,Female,Lucknow,57,Monthly,Fiber,1867.35,2,1,Credit Card,No,No
+SUB0134,57,Male,Delhi,62,Monthly,DSL,1318.98,3,0,Bank Transfer,No,No
+SUB0135,68,Female,Noida,2,Monthly,Fiber,2442.77,3,1,Debit Card,Yes,No
+SUB0136,68,Female,Delhi,35,Monthly,Fiber,385.5,1,1,Credit Card,Yes,Yes
+SUB0137,23,Female,Pune,41,Monthly,Fiber,2470.16,2,1,UPI,Yes,Yes
+SUB0138,42,Male,Gurugram,61,Annual,Wireless,2167.66,1,0,Debit Card,Yes,No
+SUB0139,57,Male,Pune,17,Monthly,Wireless,2342.65,2,0,Credit Card,No,No
+SUB0140,18,Female,Pune,23,Monthly,Fiber,859.5,1,1,Bank Transfer,Yes,No
+SUB0141,41,Female,Delhi,13,Monthly,DSL,612.41,0,1,Credit Card,No,Yes
+SUB0142,54,Male,Gurugram,55,Monthly,DSL,1758.29,1,1,Debit Card,Yes,No
+SUB0143,60,Male,Delhi,72,Monthly,DSL,1433.89,3,2,Bank Transfer,No,Yes
+SUB0144,39,Male,Delhi,11,Monthly,Wireless,1449.97,2,0,Credit Card,No,Yes
+SUB0145,63,Female,Mumbai,17,Quarterly,DSL,2333.16,1,3,Credit Card,No,No
+SUB0146,53,Male,Noida,23,Quarterly,Wireless,1663.18,0,1,Debit Card,No,No
+SUB0147,20,Male,Delhi,65,Quarterly,Fiber,983.34,3,0,Credit Card,No,No
+SUB0148,32,Male,Gurugram,33,Quarterly,Fiber,1179.15,1,2,UPI,Yes,No
+SUB0149,67,Female,Mumbai,21,Monthly,DSL,592.69,3,1,Credit Card,No,No
+SUB0150,18,Male,Lucknow,24,Monthly,Wireless,722.09,3,1,UPI,No,No
+SUB0151,23,Female,Pune,44,Monthly,DSL,614.37,2,0,Debit Card,Yes,No
+SUB0152,36,Female,Gurugram,28,Monthly,DSL,2081.64,1,2,UPI,Yes,No
+SUB0153,70,Female,Mumbai,11,Monthly,Fiber,1849.72,2,0,Credit Card,No,No
+SUB0154,55,Male,Delhi,60,Monthly,DSL,1465.76,0,4,Bank Transfer,Yes,Yes
+SUB0155,25,Female,Gurugram,31,Quarterly,Wireless,1122.61,0,4,Debit Card,Yes,Yes
+SUB0156,38,Male,Pune,19,Monthly,DSL,1769.69,0,0,Debit Card,Yes,Yes
+SUB0157,67,Male,Delhi,53,Monthly,Fiber,2087.39,2,1,Debit Card,Yes,No
+SUB0158,29,Male,Lucknow,54,Quarterly,Wireless,2237.71,4,0,Credit Card,Yes,No
+SUB0159,48,Female,Mumbai,12,Monthly,Wireless,1502.44,3,1,Debit Card,Yes,No
+SUB0160,42,Male,Hyderabad,6,Annual,DSL,2102.75,3,4,UPI,No,No
+SUB0161,58,Female,Noida,4,Annual,DSL,1423.87,2,0,Debit Card,Yes,No
+SUB0162,57,Male,Hyderabad,56,Annual,DSL,1342.97,4,1,Debit Card,Yes,No
+SUB0163,62,Female,Gurugram,46,Monthly,Wireless,2202.95,1,0,Bank Transfer,No,No
+SUB0164,24,Female,Lucknow,58,Monthly,DSL,1149.02,1,0,Bank Transfer,No,No
+SUB0165,42,Male,Mumbai,46,Quarterly,Fiber,1170.01,1,5,UPI,Yes,Yes
+SUB0166,54,Female,Pune,29,Quarterly,Fiber,969.8,2,3,Credit Card,Yes,No
+SUB0167,40,Female,Noida,43,Quarterly,Wireless,1440.14,3,0,Debit Card,No,No
+SUB0168,53,Other,Lucknow,53,Monthly,Wireless,1497.67,2,1,Credit Card,No,Yes
+SUB0169,51,Female,Noida,29,Monthly,Wireless,1752.01,1,1,Debit Card,Yes,No
+SUB0170,37,Female,Delhi,66,Monthly,Fiber,1246.11,2,0,Bank Transfer,Yes,No
+SUB0171,23,Female,Mumbai,65,Monthly,Fiber,778.24,0,0,Credit Card,No,No
+SUB0172,69,Female,Hyderabad,58,Monthly,DSL,2206.05,2,3,Bank Transfer,No,No
+SUB0173,61,Male,Lucknow,72,Annual,Fiber,1060.2,2,0,Bank Transfer,Yes,No
+SUB0174,65,Female,Hyderabad,29,Monthly,DSL,2329.48,2,1,Bank Transfer,No,No
+SUB0175,33,Female,Mumbai,9,Quarterly,DSL,755.18,3,0,UPI,No,Yes
+SUB0176,34,Male,Lucknow,35,Annual,Fiber,1531.13,0,3,Credit Card,No,No
+SUB0177,35,Female,Mumbai,54,Monthly,Fiber,1479.55,1,1,UPI,No,No
+SUB0178,19,Male,Mumbai,57,Monthly,DSL,2122.03,2,0,UPI,No,No
+SUB0179,26,Other,Noida,28,Quarterly,Wireless,604.47,0,1,UPI,Yes,Yes
+SUB0180,34,Female,Hyderabad,22,Monthly,DSL,2300.86,0,2,Credit Card,Yes,Yes
+SUB0181,70,Female,Gurugram,33,Monthly,Fiber,1468.14,3,0,UPI,No,Yes
+SUB0182,28,Female,Noida,58,Annual,Fiber,1588.44,1,0,Credit Card,Yes,No
+SUB0183,44,Female,Gurugram,5,Quarterly,DSL,1421.37,3,0,Bank Transfer,Yes,Yes
+SUB0184,47,Male,Pune,24,Annual,Fiber,378.25,2,3,Bank Transfer,Yes,Yes
+SUB0185,37,Male,Noida,17,Annual,Wireless,1392.6,4,1,Bank Transfer,No,No
+SUB0186,66,Female,Gurugram,59,Monthly,Wireless,878.81,1,1,UPI,No,No
+SUB0187,22,Female,Gurugram,34,Quarterly,Fiber,1052.91,2,2,Debit Card,Yes,Yes
+SUB0188,64,Female,Pune,7,Quarterly,Wireless,1727.02,3,0,Debit Card,Yes,No
+SUB0189,57,Other,Pune,19,Quarterly,Fiber,1393.93,1,0,UPI,Yes,No
+SUB0190,34,Male,Pune,4,Quarterly,DSL,504.08,0,1,Bank Transfer,No,Yes
+SUB0191,58,Female,Delhi,35,Quarterly,Wireless,459.69,1,0,Credit Card,No,Yes
+SUB0192,40,Male,Gurugram,72,Annual,Fiber,707.45,2,0,Bank Transfer,Yes,Yes
+SUB0193,69,Female,Pune,41,Monthly,Fiber,718.95,6,2,UPI,Yes,No
+SUB0194,19,Male,Noida,63,Quarterly,Fiber,1637.26,1,1,Debit Card,No,No
+SUB0195,19,Male,Delhi,54,Monthly,Wireless,690.19,1,1,UPI,Yes,Yes
+SUB0196,46,Male,Gurugram,64,Quarterly,Fiber,2238.78,2,0,Bank Transfer,No,No
+SUB0197,67,Female,Pune,23,Annual,DSL,760.47,1,1,Debit Card,Yes,No
+SUB0198,21,Female,Pune,69,Annual,DSL,499.49,3,0,UPI,Yes,No
+SUB0199,59,Other,Delhi,18,Monthly,Wireless,2225.64,1,2,UPI,Yes,Yes
+SUB0200,67,Female,Pune,32,Monthly,Wireless,948.72,3,1,Credit Card,Yes,Yes
+SUB0201,43,Female,Noida,50,Monthly,Wireless,1234.93,3,0,UPI,Yes,Yes
+SUB0202,63,Male,Hyderabad,21,Monthly,Wireless,2408.86,4,0,UPI,No,No
+SUB0203,58,Male,Mumbai,20,Monthly,DSL,2376.61,1,3,Bank Transfer,Yes,No
+SUB0204,29,Male,Delhi,10,Annual,DSL,1871.82,3,0,Bank Transfer,Yes,No
+SUB0205,63,Male,Gurugram,1,Monthly,Fiber,450.67,3,2,Debit Card,No,Yes
+SUB0206,55,Male,Hyderabad,37,Annual,Wireless,1604.35,1,1,Bank Transfer,No,No
+SUB0207,18,Female,Mumbai,72,Monthly,DSL,2474.97,3,2,Debit Card,Yes,Yes
+SUB0208,48,Male,Pune,16,Quarterly,DSL,2382.22,4,2,UPI,Yes,No
+SUB0209,52,Male,Hyderabad,32,Quarterly,Fiber,532.21,0,1,Debit Card,Yes,No
+SUB0210,60,Male,Delhi,68,Quarterly,Fiber,1170.13,0,0,UPI,Yes,No
+SUB0211,58,Female,Lucknow,56,Quarterly,DSL,993.18,2,1,Bank Transfer,No,No
+SUB0212,43,Female,Gurugram,1,Quarterly,DSL,584.4,1,2,Credit Card,Yes,No
+SUB0213,33,Male,Hyderabad,37,Annual,DSL,1827.56,1,1,UPI,Yes,No
+SUB0214,28,Female,Mumbai,11,Quarterly,Fiber,901.47,1,1,Credit Card,No,No
+SUB0215,22,Female,Pune,18,Monthly,Fiber,1057.7,1,0,Debit Card,Yes,No
+SUB0216,51,Male,Gurugram,18,Monthly,Wireless,497.79,2,1,Bank Transfer,Yes,Yes
+SUB0217,68,Male,Hyderabad,45,Quarterly,DSL,1394.53,0,1,Debit Card,Yes,No
+SUB0218,22,Female,Delhi,15,Monthly,DSL,646.97,0,0,UPI,No,No
+SUB0219,55,Female,Lucknow,19,Monthly,Fiber,1249.6,3,0,Bank Transfer,No,Yes
+SUB0220,48,Female,Noida,17,Quarterly,DSL,614.35,2,0,Bank Transfer,Yes,No
+SUB0221,27,Male,Lucknow,26,Monthly,DSL,2397.47,3,1,Credit Card,No,Yes
+SUB0222,29,Male,Delhi,48,Annual,DSL,617.96,1,0,Debit Card,Yes,No
+SUB0223,33,Female,Delhi,29,Quarterly,Wireless,1447.15,2,2,Bank Transfer,Yes,Yes
+SUB0224,54,Female,Delhi,24,Quarterly,Wireless,732.36,2,0,Credit Card,Yes,No
+SUB0225,33,Female,Mumbai,38,Quarterly,Fiber,467,2,0,UPI,Yes,No
+SUB0226,61,Female,Noida,45,Annual,DSL,744.08,2,1,UPI,Yes,Yes
+SUB0227,37,Female,Pune,2,Quarterly,Wireless,419.5,1,0,Debit Card,No,No
+SUB0228,23,Male,Hyderabad,65,Annual,DSL,605.67,4,1,Bank Transfer,Yes,No
+SUB0229,23,Female,Delhi,66,Monthly,Fiber,1384.67,3,0,Debit Card,No,Yes
+SUB0230,39,Female,Mumbai,44,Quarterly,Fiber,1732.99,1,0,Debit Card,No,No
+SUB0231,39,Male,Hyderabad,42,Quarterly,Wireless,491.15,2,2,Credit Card,Yes,Yes
+SUB0232,56,Female,Gurugram,51,Monthly,Wireless,1269.24,1,1,Credit Card,Yes,Yes
+SUB0233,43,Female,Lucknow,32,Monthly,Fiber,1577.74,3,4,UPI,Yes,Yes
+SUB0234,26,Female,Pune,27,Quarterly,DSL,814.3,2,0,Credit Card,Yes,No
+SUB0235,29,Female,Delhi,26,Monthly,DSL,1117.57,2,1,Debit Card,Yes,No
+SUB0236,48,Female,Mumbai,12,Annual,Fiber,457.04,2,1,Bank Transfer,No,Yes
+SUB0237,35,Male,Gurugram,61,Monthly,DSL,783.29,3,0,Bank Transfer,No,No
+SUB0238,53,Female,Delhi,24,Monthly,Wireless,1325.86,5,3,Bank Transfer,Yes,Yes
+SUB0239,66,Male,Lucknow,21,Quarterly,Fiber,2477.97,1,2,UPI,Yes,No
+SUB0240,36,Male,Noida,70,Monthly,Fiber,2490.78,3,1,Bank Transfer,Yes,Yes
+SUB0241,47,Female,Delhi,37,Monthly,DSL,2454.17,2,1,UPI,No,No
+SUB0242,62,Female,Noida,45,Quarterly,Fiber,1229.79,3,2,Debit Card,Yes,Yes
+SUB0243,29,Female,Hyderabad,18,Monthly,Wireless,476.5,1,1,Bank Transfer,Yes,No
+SUB0244,45,Female,Pune,20,Monthly,DSL,1010.86,3,2,Bank Transfer,No,No
+SUB0245,34,Male,Hyderabad,53,Quarterly,Fiber,821.97,1,1,Debit Card,Yes,No
+SUB0246,51,Female,Mumbai,33,Quarterly,DSL,330.08,5,0,Credit Card,Yes,No
+SUB0247,57,Male,Delhi,11,Annual,Wireless,508.51,2,2,Debit Card,No,Yes
+SUB0248,25,Male,Gurugram,61,Monthly,DSL,1296.02,3,0,Debit Card,Yes,No
+SUB0249,27,Male,Noida,29,Monthly,DSL,1046.26,2,2,Debit Card,Yes,No
+SUB0250,19,Male,Mumbai,49,Annual,Fiber,695.78,2,2,Credit Card,Yes,No
+SUB0251,18,Male,Noida,25,Quarterly,Fiber,1874.42,1,0,Credit Card,Yes,No
+SUB0252,20,Male,Lucknow,41,Monthly,Fiber,1084.65,1,0,Debit Card,No,Yes
+SUB0253,55,Other,Gurugram,56,Annual,Fiber,2173.11,0,1,UPI,Yes,No
+SUB0254,65,Female,Gurugram,64,Monthly,Fiber,829.15,1,1,Bank Transfer,No,Yes
+SUB0255,39,Female,Lucknow,15,Annual,DSL,1483.47,0,0,UPI,Yes,Yes
+SUB0256,64,Female,Mumbai,49,Quarterly,Fiber,704.11,2,2,Bank Transfer,No,No
+SUB0257,56,Female,Noida,66,Annual,DSL,1388.66,3,1,UPI,No,No
+SUB0258,60,Male,Mumbai,47,Annual,Wireless,634.43,1,0,Debit Card,Yes,Yes
+SUB0259,57,Female,Noida,11,Monthly,Wireless,654.47,4,0,Credit Card,No,No
+SUB0260,28,Male,Hyderabad,14,Annual,DSL,1645.89,1,1,Debit Card,No,Yes
+SUB0261,45,Male,Pune,15,Monthly,Fiber,879.33,2,0,Credit Card,No,Yes
+SUB0262,45,Female,Hyderabad,8,Quarterly,DSL,678.21,1,0,Bank Transfer,Yes,No
+SUB0263,52,Male,Lucknow,55,Quarterly,Wireless,2344.49,0,1,UPI,No,Yes
+SUB0264,60,Female,Hyderabad,70,Monthly,DSL,393.61,3,1,Bank Transfer,Yes,Yes
+SUB0265,23,Male,Gurugram,38,Monthly,Wireless,1542.33,1,1,Debit Card,No,Yes
+SUB0266,53,Male,Noida,44,Monthly,Wireless,1505.18,2,0,Bank Transfer,No,Yes
+SUB0267,62,Female,Mumbai,56,Monthly,Fiber,850.34,2,2,UPI,Yes,Yes
+SUB0268,24,Male,Mumbai,30,Monthly,Fiber,1295.1,1,1,UPI,No,Yes
+SUB0269,39,Female,Gurugram,35,Annual,Fiber,492.02,4,0,Credit Card,No,No
+SUB0270,65,Male,Hyderabad,43,Monthly,Fiber,1885.79,1,1,Credit Card,Yes,Yes
+SUB0271,19,Male,Lucknow,22,Annual,Fiber,786.73,2,1,Bank Transfer,Yes,No
+SUB0272,26,Female,Gurugram,5,Annual,DSL,724.45,2,1,Bank Transfer,Yes,No
+SUB0273,60,Male,Pune,41,Quarterly,DSL,991.73,5,1,Credit Card,Yes,No
+SUB0274,27,Male,Lucknow,60,Monthly,DSL,2284.21,3,3,Bank Transfer,Yes,Yes
+SUB0275,55,Male,Delhi,6,Annual,Wireless,2051.23,1,1,UPI,No,No
+SUB0276,65,Male,Gurugram,16,Quarterly,Wireless,2382.16,0,1,Debit Card,Yes,Yes
+SUB0277,44,Male,Hyderabad,19,Quarterly,Wireless,1733.32,1,2,UPI,No,No
+SUB0278,43,Female,Mumbai,58,Annual,Wireless,1757.43,2,0,Debit Card,No,Yes
+SUB0279,40,Male,Hyderabad,37,Quarterly,DSL,1355.07,3,0,Credit Card,No,No
+SUB0280,37,Male,Mumbai,39,Monthly,Wireless,2290.41,1,1,Credit Card,Yes,No
+SUB0281,38,Female,Delhi,47,Annual,DSL,1422.93,1,0,Credit Card,Yes,No
+SUB0282,47,Female,Mumbai,20,Monthly,Fiber,1080.13,2,3,Credit Card,No,No
+SUB0283,65,Female,Gurugram,52,Annual,Fiber,1707.83,1,1,Bank Transfer,Yes,No
+SUB0284,70,Female,Hyderabad,3,Monthly,Fiber,1500.51,2,1,Bank Transfer,Yes,No
+SUB0285,63,Female,Noida,9,Monthly,Wireless,571.84,1,3,Credit Card,No,No
+SUB0286,24,Female,Noida,59,Monthly,Fiber,1163,2,1,Credit Card,Yes,No
+SUB0287,34,Male,Delhi,48,Monthly,Wireless,988.32,2,1,Debit Card,Yes,Yes
+SUB0288,58,Female,Mumbai,13,Annual,Wireless,2162.03,1,0,Debit Card,Yes,No
+SUB0289,46,Female,Lucknow,32,Monthly,DSL,1132.45,1,1,UPI,Yes,Yes
+SUB0290,35,Male,Pune,4,Quarterly,Wireless,2106.42,3,1,Debit Card,No,No
+SUB0291,34,Female,Hyderabad,49,Monthly,Wireless,1272.26,2,1,Bank Transfer,Yes,No
+SUB0292,24,Female,Hyderabad,55,Annual,Wireless,1956.7,2,0,Bank Transfer,No,No
+SUB0293,35,Male,Pune,21,Monthly,DSL,596.62,2,1,Debit Card,No,Yes
+SUB0294,40,Other,Pune,26,Monthly,Fiber,2333.23,1,1,Credit Card,Yes,Yes
+SUB0295,40,Male,Noida,18,Monthly,Fiber,1356.23,1,0,Credit Card,Yes,No
+SUB0296,47,Female,Lucknow,29,Quarterly,Wireless,870.56,2,1,Debit Card,Yes,No
+SUB0297,32,Female,Hyderabad,20,Annual,Wireless,830.28,3,2,Credit Card,No,No
+SUB0298,28,Male,Lucknow,18,Annual,DSL,882.17,2,1,UPI,No,No
+SUB0299,65,Male,Lucknow,31,Monthly,Fiber,1105.79,2,1,Debit Card,Yes,Yes
+SUB0300,39,Male,Gurugram,62,Monthly,Wireless,1877.54,6,2,UPI,Yes,Yes
+SUB0301,31,Male,Noida,55,Monthly,Fiber,2388.13,1,1,Bank Transfer,Yes,No
+SUB0302,51,Female,Lucknow,22,Monthly,DSL,1770.88,3,5,Credit Card,Yes,Yes
+SUB0303,46,Female,Mumbai,68,Quarterly,DSL,1502.77,2,3,Credit Card,Yes,No
+SUB0304,48,Male,Lucknow,16,Monthly,Fiber,1285.92,1,1,UPI,Yes,Yes
+SUB0305,29,Male,Pune,66,Quarterly,Fiber,2121.03,2,1,UPI,No,Yes
+SUB0306,56,Female,Noida,23,Annual,Fiber,2168.25,3,0,Bank Transfer,Yes,No
+SUB0307,28,Male,Gurugram,39,Monthly,Wireless,943.68,2,1,Debit Card,Yes,No
+SUB0308,62,Female,Pune,15,Monthly,Wireless,2396.52,2,2,Bank Transfer,No,No
+SUB0309,40,Male,Gurugram,55,Monthly,DSL,1168.25,0,1,Bank Transfer,No,No
+SUB0310,39,Female,Noida,23,Monthly,DSL,2059.17,1,2,UPI,Yes,No
+SUB0311,38,Male,Noida,63,Monthly,DSL,2426,3,2,Credit Card,No,Yes
+SUB0312,40,Female,Pune,6,Quarterly,DSL,1847.05,1,2,Bank Transfer,Yes,Yes
+SUB0313,53,Male,Delhi,37,Monthly,DSL,654.41,2,0,Credit Card,No,No
+SUB0314,44,Male,Delhi,12,Quarterly,DSL,1588.5,0,1,Debit Card,Yes,No
+SUB0315,24,Female,Delhi,65,Annual,DSL,560.31,2,0,Debit Card,No,No
+SUB0316,48,Male,Hyderabad,31,Annual,DSL,2035.11,3,1,Debit Card,Yes,Yes
+SUB0317,32,Male,Delhi,49,Quarterly,DSL,917.89,4,2,Bank Transfer,No,No
+SUB0318,23,Male,Gurugram,64,Monthly,Wireless,1828.47,1,0,Bank Transfer,No,No
+SUB0319,62,Female,Delhi,39,Monthly,Fiber,2301.2,1,2,Debit Card,Yes,Yes
+SUB0320,34,Male,Pune,5,Monthly,Fiber,697.22,0,2,Debit Card,Yes,Yes
+SUB0321,49,Male,Delhi,16,Annual,DSL,1163.29,0,1,Credit Card,Yes,Yes
+SUB0322,27,Male,Delhi,16,Annual,Fiber,1722.66,2,0,UPI,Yes,No
+SUB0323,35,Male,Gurugram,66,Monthly,Fiber,1222.25,3,4,Debit Card,No,No
+SUB0324,38,Male,Pune,66,Monthly,Wireless,683.6,3,0,UPI,No,Yes
+SUB0325,25,Female,Delhi,35,Monthly,DSL,362.96,1,3,Debit Card,Yes,Yes
+SUB0326,69,Female,Mumbai,65,Monthly,DSL,1193.52,3,4,Credit Card,Yes,No
+SUB0327,34,Female,Hyderabad,18,Annual,Wireless,1727.26,0,0,Bank Transfer,No,No
+SUB0328,48,Female,Pune,49,Monthly,Fiber,1561.77,1,1,Bank Transfer,Yes,Yes
+SUB0329,47,Female,Hyderabad,29,Monthly,DSL,642.73,1,2,Debit Card,No,Yes
+SUB0330,40,Female,Gurugram,18,Monthly,Fiber,1290.53,3,1,Debit Card,Yes,Yes
+SUB0331,49,Male,Lucknow,19,Monthly,DSL,1111.84,0,1,Credit Card,Yes,Yes
+SUB0332,47,Male,Noida,31,Monthly,Fiber,902.25,1,1,Credit Card,Yes,No
+SUB0333,22,Female,Pune,25,Annual,Wireless,1903.4,1,1,UPI,Yes,No
+SUB0334,53,Male,Mumbai,16,Monthly,Fiber,980.23,4,3,UPI,No,Yes
+SUB0335,24,Male,Delhi,25,Quarterly,Fiber,1487.31,0,2,Debit Card,Yes,No
+SUB0336,41,Male,Lucknow,10,Monthly,Fiber,2330.09,4,0,Bank Transfer,No,No
+SUB0337,37,Male,Pune,70,Monthly,Fiber,1485.41,2,0,UPI,No,No
+SUB0338,41,Other,Noida,28,Monthly,Fiber,1656.45,1,1,Credit Card,Yes,No
+SUB0339,21,Male,Delhi,8,Monthly,Fiber,460.14,1,1,Debit Card,Yes,Yes
+SUB0340,55,Male,Pune,42,Monthly,Wireless,690.9,0,3,Debit Card,No,Yes
+SUB0341,40,Male,Mumbai,64,Monthly,Wireless,521.09,0,1,Debit Card,No,Yes
+SUB0342,21,Female,Delhi,26,Annual,Wireless,1981.59,1,0,Debit Card,Yes,No
+SUB0343,18,Male,Lucknow,61,Quarterly,Wireless,2138.03,0,1,UPI,Yes,No
+SUB0344,46,Male,Hyderabad,44,Annual,Wireless,709.2,1,0,Credit Card,No,No
+SUB0345,53,Male,Mumbai,54,Monthly,DSL,781.4,4,1,Credit Card,Yes,Yes
+SUB0346,47,Male,Noida,22,Quarterly,DSL,1010.06,0,0,UPI,No,Yes
+SUB0347,56,Female,Noida,3,Quarterly,DSL,1599.37,1,3,Credit Card,Yes,Yes
+SUB0348,58,Female,Mumbai,25,Monthly,Fiber,1666.95,0,2,Credit Card,No,No
+SUB0349,64,Male,Delhi,67,Monthly,DSL,1809.86,1,0,Bank Transfer,Yes,No
+SUB0350,70,Male,Gurugram,57,Monthly,Wireless,2290.42,0,0,Credit Card,No,No
+SUB0351,64,Male,Noida,57,Annual,Fiber,948.09,2,1,Bank Transfer,Yes,Yes
+SUB0352,60,Male,Delhi,64,Monthly,Wireless,1748.27,0,2,Debit Card,Yes,No
+SUB0353,40,Male,Delhi,27,Monthly,Wireless,1530.39,1,1,Debit Card,Yes,No
+SUB0354,44,Male,Gurugram,24,Annual,DSL,971.84,3,0,Bank Transfer,No,No
+SUB0355,50,Female,Gurugram,67,Monthly,DSL,2295.31,2,1,Bank Transfer,Yes,Yes
+SUB0356,26,Male,Gurugram,42,Annual,Fiber,509.06,0,2,UPI,Yes,Yes
+SUB0357,53,Female,Pune,22,Annual,Fiber,1865.4,2,1,Credit Card,No,No
+SUB0358,49,Male,Mumbai,21,Annual,Fiber,1900.32,1,2,Debit Card,Yes,No
+SUB0359,45,Female,Noida,64,Annual,Wireless,2312.72,1,2,Bank Transfer,Yes,No
+SUB0360,62,Male,Lucknow,4,Monthly,DSL,1439.88,2,0,UPI,No,No
+SUB0361,54,Female,Hyderabad,5,Quarterly,Fiber,1006.57,0,0,Credit Card,No,No
+SUB0362,67,Female,Mumbai,54,Annual,DSL,2120.03,2,0,UPI,No,No
+SUB0363,69,Male,Delhi,1,Quarterly,Wireless,1994.78,4,1,UPI,Yes,No
+SUB0364,61,Male,Lucknow,13,Monthly,Fiber,1399.69,2,0,Bank Transfer,Yes,No
+SUB0365,33,Female,Hyderabad,72,Monthly,Fiber,1988.29,2,1,UPI,No,No
+SUB0366,28,Male,Mumbai,31,Monthly,Wireless,888.33,2,0,Bank Transfer,Yes,No
+SUB0367,33,Female,Noida,53,Monthly,Wireless,1595.91,3,2,Bank Transfer,No,Yes
+SUB0368,55,Female,Delhi,36,Quarterly,DSL,2202.4,6,1,Bank Transfer,Yes,No
+SUB0369,63,Female,Gurugram,7,Annual,Wireless,998.57,1,2,UPI,No,No
+SUB0370,64,Male,Noida,14,Annual,DSL,1362.81,4,3,UPI,No,Yes
+SUB0371,54,Male,Noida,55,Quarterly,DSL,2391.3,1,0,Credit Card,Yes,No
+SUB0372,54,Male,Gurugram,7,Monthly,Fiber,2055.07,2,1,Debit Card,Yes,No
+SUB0373,68,Male,Delhi,43,Monthly,Wireless,2250.49,2,2,Bank Transfer,Yes,No
+SUB0374,54,Male,Gurugram,26,Monthly,Wireless,1146.54,5,0,Credit Card,Yes,Yes
+SUB0375,25,Male,Lucknow,27,Monthly,Fiber,2491.31,1,1,UPI,No,No
+SUB0376,44,Other,Lucknow,69,Monthly,Wireless,634.64,3,2,Bank Transfer,Yes,No
+SUB0377,37,Female,Delhi,44,Monthly,Wireless,1440.3,0,2,Bank Transfer,Yes,No
+SUB0378,51,Female,Pune,45,Monthly,Fiber,1353.4,3,0,Debit Card,Yes,No
+SUB0379,51,Female,Lucknow,26,Quarterly,Fiber,2055.55,1,2,Debit Card,No,No
+SUB0380,33,Male,Pune,28,Monthly,DSL,2297.96,1,2,Bank Transfer,Yes,Yes
+SUB0381,33,Male,Gurugram,50,Monthly,DSL,1907.51,2,3,Credit Card,Yes,No
+SUB0382,22,Female,Mumbai,3,Monthly,DSL,1678,0,3,UPI,No,Yes
+SUB0383,33,Male,Noida,18,Quarterly,DSL,1239.34,2,0,Debit Card,Yes,No
+SUB0384,61,Male,Gurugram,44,Quarterly,Wireless,1421.72,0,2,Credit Card,Yes,Yes
+SUB0385,52,Female,Lucknow,45,Monthly,DSL,1419.46,2,1,Bank Transfer,No,No
+SUB0386,67,Female,Pune,7,Monthly,Fiber,343.81,1,2,Bank Transfer,Yes,Yes
+SUB0387,67,Female,Mumbai,57,Annual,Fiber,1405.7,3,2,Credit Card,No,No
+SUB0388,63,Female,Delhi,40,Quarterly,Wireless,2182.14,3,1,Credit Card,No,No
+SUB0389,27,Male,Lucknow,18,Quarterly,Wireless,1859.4,3,1,Credit Card,No,Yes
+SUB0390,35,Male,Noida,55,Monthly,DSL,2049.56,2,2,Debit Card,Yes,Yes
+SUB0391,21,Female,Hyderabad,72,Annual,Fiber,1158.07,0,1,Debit Card,Yes,No
+SUB0392,22,Male,Gurugram,31,Annual,Fiber,1462.74,3,1,Debit Card,Yes,Yes
+SUB0393,30,Female,Noida,21,Monthly,Fiber,372.66,3,1,Debit Card,Yes,Yes
+SUB0394,32,Female,Noida,22,Quarterly,Fiber,1141.6,7,1,Bank Transfer,Yes,No
+SUB0395,18,Female,Gurugram,43,Monthly,DSL,1342.72,3,3,Credit Card,Yes,Yes
+SUB0396,62,Male,Pune,4,Quarterly,Fiber,860.46,1,1,UPI,No,Yes
+SUB0397,45,Male,Gurugram,35,Monthly,Fiber,367.73,5,2,Bank Transfer,Yes,Yes
+SUB0398,52,Male,Delhi,2,Monthly,Fiber,1817.9,2,0,Bank Transfer,No,No
+SUB0399,52,Female,Noida,3,Annual,Wireless,1256.19,3,0,Debit Card,No,Yes
+SUB0400,69,Male,Noida,31,Annual,DSL,1213.49,2,1,Credit Card,No,No
+SUB0401,25,Female,Gurugram,54,Monthly,Fiber,848.97,2,2,Credit Card,No,Yes
+SUB0402,36,Female,Lucknow,64,Annual,Wireless,1482.23,1,0,Credit Card,No,No
+SUB0403,34,Male,Lucknow,7,Monthly,DSL,1262.66,1,0,UPI,Yes,Yes
+SUB0404,47,Male,Lucknow,18,Monthly,Fiber,1341.77,1,2,Debit Card,Yes,Yes
+SUB0405,45,Female,Delhi,31,Annual,Wireless,1576.92,4,0,Credit Card,No,No
+SUB0406,59,Male,Mumbai,42,Monthly,Wireless,312.91,2,2,Credit Card,No,No
+SUB0407,47,Male,Delhi,72,Monthly,DSL,2295.93,2,0,Debit Card,No,No
+SUB0408,30,Male,Mumbai,50,Quarterly,Fiber,455.39,2,1,Bank Transfer,No,Yes
+SUB0409,47,Male,Pune,39,Monthly,Fiber,1291.03,1,0,UPI,Yes,Yes
+SUB0410,69,Female,Hyderabad,5,Monthly,DSL,755.22,2,2,Bank Transfer,Yes,No
+SUB0411,48,Male,Gurugram,6,Monthly,Wireless,1451.32,2,1,Debit Card,No,Yes
+SUB0412,49,Female,Delhi,12,Quarterly,Wireless,915.51,2,0,Bank Transfer,Yes,No
+SUB0413,27,Female,Mumbai,48,Monthly,Wireless,2191.01,2,1,Credit Card,Yes,No
+SUB0414,18,Male,Gurugram,24,Monthly,Wireless,1170.99,2,2,Bank Transfer,No,No
+SUB0415,29,Male,Pune,18,Quarterly,DSL,1704.26,3,2,Debit Card,Yes,Yes
+SUB0416,19,Female,Delhi,49,Monthly,DSL,846.54,6,1,Debit Card,Yes,Yes
+SUB0417,41,Male,Pune,59,Monthly,Wireless,341.69,2,2,Debit Card,No,No
+SUB0418,64,Male,Gurugram,32,Quarterly,Wireless,1188.14,1,1,Credit Card,Yes,No
+SUB0419,41,Male,Hyderabad,64,Annual,DSL,1479.27,3,1,Debit Card,No,No
+SUB0420,52,Female,Lucknow,53,Monthly,Fiber,1310,0,0,Bank Transfer,Yes,No
+SUB0421,63,Female,Noida,52,Annual,Wireless,2415.43,4,1,Bank Transfer,No,No
+SUB0422,58,Female,Hyderabad,63,Quarterly,Fiber,1854.05,3,0,UPI,Yes,No
+SUB0423,52,Female,Delhi,14,Monthly,DSL,2489.47,0,1,Debit Card,Yes,No
+SUB0424,59,Female,Lucknow,55,Annual,DSL,948.13,2,1,Bank Transfer,Yes,No
+SUB0425,32,Female,Mumbai,69,Quarterly,Wireless,2034.92,2,0,Debit Card,Yes,Yes
+SUB0426,40,Female,Hyderabad,72,Quarterly,Fiber,1521.23,1,2,Credit Card,Yes,No
+SUB0427,39,Female,Hyderabad,42,Quarterly,DSL,1644.87,0,1,Credit Card,No,No
+SUB0428,60,Male,Pune,55,Quarterly,DSL,2467.88,1,3,Debit Card,No,No
+SUB0429,39,Male,Gurugram,64,Annual,Fiber,1737.77,0,2,Debit Card,Yes,No
+SUB0430,67,Female,Hyderabad,62,Quarterly,Fiber,2276.4,1,1,Credit Card,No,Yes
+SUB0431,27,Male,Mumbai,65,Annual,DSL,1895.65,2,5,Credit Card,No,Yes
+SUB0432,27,Female,Pune,60,Quarterly,Wireless,579.25,1,0,Credit Card,No,Yes
+SUB0433,55,Female,Pune,28,Annual,DSL,1837.73,1,1,UPI,Yes,Yes
+SUB0434,58,Male,Mumbai,53,Annual,Wireless,1364.49,2,0,UPI,Yes,No
+SUB0435,53,Female,Delhi,30,Monthly,Wireless,2320.36,0,3,UPI,No,No
+SUB0436,34,Female,Gurugram,58,Monthly,Wireless,2074.04,1,1,Credit Card,Yes,No
+SUB0437,18,Female,Lucknow,59,Quarterly,Wireless,528.1,2,2,Debit Card,Yes,No
+SUB0438,35,Male,Mumbai,68,Monthly,Wireless,593.61,0,0,Credit Card,No,No
+SUB0439,42,Male,Pune,43,Quarterly,Wireless,452.14,1,0,Bank Transfer,Yes,No
+SUB0440,39,Female,Noida,35,Annual,Fiber,1384.14,3,0,UPI,No,No
+SUB0441,66,Female,Pune,12,Annual,Wireless,476.7,2,1,Credit Card,Yes,No
+SUB0442,63,Female,Mumbai,46,Monthly,Fiber,1891.09,2,0,UPI,No,Yes
+SUB0443,59,Male,Noida,41,Quarterly,Wireless,1514.19,3,0,Credit Card,No,No
+SUB0444,19,Female,Noida,38,Monthly,DSL,2137.95,0,0,Debit Card,No,Yes
+SUB0445,24,Male,Gurugram,49,Monthly,Wireless,914.55,1,1,Credit Card,No,No
+SUB0446,40,Male,Mumbai,62,Monthly,DSL,1441.11,1,1,Credit Card,No,No
+SUB0447,50,Female,Noida,11,Monthly,DSL,557.46,3,0,Debit Card,Yes,No
+SUB0448,54,Male,Noida,32,Monthly,DSL,2245.14,3,0,Bank Transfer,No,Yes
+SUB0449,33,Female,Noida,53,Quarterly,DSL,684.01,2,1,UPI,No,No
+SUB0450,23,Female,Gurugram,60,Quarterly,DSL,524.2,0,1,UPI,Yes,No
+SUB0451,35,Female,Hyderabad,57,Monthly,DSL,750.11,2,1,UPI,Yes,No
+SUB0452,59,Female,Mumbai,58,Monthly,DSL,2072.71,1,2,Debit Card,Yes,Yes
+SUB0453,70,Male,Mumbai,62,Monthly,DSL,531.79,1,0,Bank Transfer,Yes,No
+SUB0454,67,Male,Noida,70,Annual,Fiber,1650.74,2,1,UPI,No,No
+SUB0455,49,Female,Mumbai,44,Annual,DSL,1940.6,2,0,UPI,Yes,No
+SUB0456,22,Female,Lucknow,18,Monthly,Fiber,1951.38,4,1,Debit Card,Yes,Yes
+SUB0457,69,Male,Hyderabad,41,Monthly,Fiber,717.13,3,3,Bank Transfer,Yes,Yes
+SUB0458,26,Female,Mumbai,52,Monthly,DSL,434.57,2,2,Debit Card,Yes,Yes
+SUB0459,32,Female,Gurugram,8,Quarterly,Fiber,1286.37,4,3,Bank Transfer,No,Yes
+SUB0460,69,Male,Gurugram,55,Monthly,DSL,744.47,3,0,Debit Card,Yes,No
+SUB0461,44,Male,Delhi,40,Monthly,Wireless,1837.4,1,2,UPI,Yes,No
+SUB0462,28,Male,Delhi,68,Monthly,Wireless,1083.72,0,0,Credit Card,Yes,Yes
+SUB0463,44,Female,Hyderabad,16,Monthly,Fiber,1287.58,1,1,Bank Transfer,No,No
+SUB0464,22,Female,Hyderabad,66,Monthly,DSL,548.67,3,1,Debit Card,No,No
+SUB0465,34,Female,Lucknow,33,Monthly,DSL,1547.61,1,0,UPI,Yes,No
+SUB0466,68,Male,Pune,42,Quarterly,Wireless,707.15,2,0,UPI,Yes,No
+SUB0467,33,Female,Lucknow,48,Monthly,DSL,1792.77,2,0,Debit Card,Yes,No
+SUB0468,65,Female,Gurugram,42,Monthly,Wireless,455.57,1,1,Credit Card,Yes,Yes
+SUB0469,46,Female,Noida,66,Quarterly,Wireless,2445.97,2,3,Debit Card,No,No
+SUB0470,52,Male,Noida,13,Monthly,Fiber,1804.96,0,1,Credit Card,Yes,Yes
+SUB0471,55,Male,Noida,53,Annual,DSL,698.81,3,3,Credit Card,Yes,Yes
+SUB0472,47,Male,Hyderabad,71,Annual,DSL,330.01,5,0,Debit Card,Yes,No
+SUB0473,19,Female,Delhi,16,Monthly,DSL,1034.82,4,1,UPI,Yes,No
+SUB0474,66,Male,Lucknow,19,Annual,DSL,635.19,2,1,Credit Card,Yes,No
+SUB0475,43,Female,Hyderabad,35,Quarterly,Fiber,779.5,3,2,Credit Card,Yes,No
+SUB0476,52,Female,Gurugram,53,Quarterly,DSL,2219.05,4,0,Bank Transfer,Yes,No
+SUB0477,47,Female,Pune,70,Monthly,Wireless,1626.05,2,1,Debit Card,Yes,No
+SUB0478,52,Male,Delhi,58,Monthly,Fiber,687.21,4,0,Credit Card,Yes,Yes
+SUB0479,36,Female,Mumbai,58,Monthly,DSL,1523.65,3,1,Credit Card,No,No
+SUB0480,62,Male,Delhi,32,Annual,Wireless,861.72,2,1,UPI,Yes,No
+SUB0481,29,Male,Delhi,47,Quarterly,DSL,2446.64,2,2,UPI,Yes,No
+SUB0482,52,Female,Delhi,16,Monthly,Wireless,371.07,2,1,Credit Card,Yes,No
+SUB0483,48,Male,Hyderabad,34,Monthly,DSL,1910.1,2,3,Bank Transfer,No,Yes
+SUB0484,44,Male,Hyderabad,14,Monthly,Fiber,1999.59,1,1,UPI,No,No
+SUB0485,19,Female,Lucknow,2,Monthly,Wireless,446.76,3,2,UPI,No,Yes
+SUB0486,38,Male,Lucknow,62,Quarterly,Fiber,677.11,1,1,Debit Card,Yes,Yes
+SUB0487,20,Female,Lucknow,58,Monthly,Fiber,1144.47,1,3,UPI,No,No
+SUB0488,44,Female,Lucknow,37,Annual,Fiber,2208.94,0,1,Bank Transfer,Yes,Yes
+SUB0489,54,Male,Delhi,2,Quarterly,Wireless,1480.4,0,2,Bank Transfer,No,Yes
+SUB0490,45,Male,Hyderabad,7,Quarterly,Wireless,1740.68,2,2,Bank Transfer,No,Yes
+SUB0491,58,Female,Hyderabad,9,Annual,Fiber,2021.63,0,1,Credit Card,Yes,No
+SUB0492,37,Female,Noida,52,Monthly,DSL,2120.87,4,0,Credit Card,Yes,No
+SUB0493,34,Male,Delhi,15,Quarterly,DSL,1346.83,2,1,Credit Card,Yes,Yes
+SUB0494,41,Female,Lucknow,19,Quarterly,Fiber,1418.34,0,0,UPI,Yes,No
+SUB0495,30,Male,Lucknow,62,Monthly,Wireless,1878.61,1,0,Debit Card,No,No
+SUB0496,60,Male,Gurugram,64,Monthly,Wireless,878.35,3,1,Bank Transfer,Yes,Yes
+SUB0497,60,Male,Delhi,55,Monthly,DSL,2178.88,1,2,Credit Card,No,No
+SUB0498,40,Female,Gurugram,23,Monthly,DSL,344.73,2,3,UPI,No,No
+SUB0499,60,Male,Delhi,42,Monthly,Wireless,729.7,2,1,Debit Card,Yes,No
+SUB0500,19,Female,Pune,15,Monthly,DSL,2059.44,1,1,Credit Card,Yes,Yes

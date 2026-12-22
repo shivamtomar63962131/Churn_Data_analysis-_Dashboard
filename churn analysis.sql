@@ -1,0 +1,144 @@
+-- Data base verification
+-- use churndb;    
+-- show TABLES;
+-- select count(*) as Total_records from customer_churn;
+-- SELECT * FROM customer_churn LIMIT 10;
+-- duplictes record
+-- SELECT Customer_ID, COUNT(*) AS Duplicate_Count
+-- FROM customer_churn
+-- GROUP BY Customer_ID
+-- HAVING COUNT(*) > 1;
+-- check missing values
+-- SELECT
+-- SUM(Customer_ID IS NULL) AS ID,
+-- SUM(Age IS NULL) AS Age,
+-- SUM(City IS NULL) AS City,
+-- SUM(Monthly_Charges IS NULL) AS Missing_Charges,
+-- SUM(Churn IS NULL) AS Missing_Churn
+-- FROM customer_churn;
+
+-- check unique value;
+
+-- SELECT DISTINCT Contract_Type
+-- FROM customer_churn;
+
+-- SELECT DISTINCT Payment_Method
+-- FROM customer_churn;
+
+-- SELECT DISTINCT Internet_Type
+-- FROM customer_churn;
+
+-- Overall Customer Churn Analysis
+-- SELECT COUNT(*) AS Total_Customers
+-- FROM customer_churn;
+-- SELECT Churn, COUNT(*) AS Customer_Count
+-- FROM customer_churn
+-- GROUP BY Churn;
+-- Overall Churn Rate
+-- SELECT ROUND(SUM(CASE WHEN Churn = 'Yes' THEN 1 ELSE 0 END)
+-- * 100.0 / COUNT(*), 2
+-- ) AS Churn_Percentage
+-- FROM customer_churn;
+-- 7. Customer Retention Rate
+-- SELECT
+-- ROUND(
+-- SUM(CASE WHEN Churn = 'No' THEN 1 ELSE 0 END)
+-- * 100.0 / COUNT(*), 2
+-- ) AS Retention_Percentage
+-- FROM customer_churn;
+-- Contract-wise total customers
+-- SELECT
+-- Contract_Type,
+-- COUNT(*) AS Total_Customers
+-- FROM customer_churn
+-- GROUP BY Contract_Type;
+-- Contract-wise Churn Rate
+-- SELECT
+-- Contract_Type,
+-- COUNT(*) AS Total_Customers,
+-- SUM(Churn = 'Yes') AS Churned_Customers,
+-- ROUND(
+-- SUM(Churn = 'Yes') * 100.0 / COUNT(*), 2
+-- ) AS Churn_Rate
+-- FROM customer_churn
+-- GROUP BY Contract_Type
+-- ORDER BY Churn_Rate DESC;
+--  City-wise Analysis
+-- SELECT City,COUNT(*) AS Total_Customers
+-- FROM customer_churn
+-- GROUP BY City
+-- ORDER BY Total_Customers DESC;
+
+-- SELECT City,COUNT(*) AS Total_Customers,
+-- SUM(Churn = 'Yes') AS Churned_Customers,
+-- ROUND(SUM(Churn = 'Yes') * 100.0 / COUNT(*), 2
+-- ) AS Churn_Rate
+-- FROM customer_churn
+-- GROUP BY City
+-- ORDER BY Churn_Rate DESC;
+
+-- Average Monthly Charges
+-- select * from customer_churn;
+-- SELECT churn, ROUND(avg(monthly_charges),2) as _avgrage_charges from customer_churn
+-- GROUP by churn;
+
+-- . Highest Monthly Charges
+-- select churn, Round(max(monthly_charges),2) as charges from customer_churn 
+-- GROUP by churn; 
+-- SELECT *
+-- FROM customer_churn
+-- ORDER BY Monthly_Charges DESC
+-- LIMIT 10;
+
+-- . High-paying churn customers
+-- SELECT Customer_ID,City,Contract_Type,Monthly_Charges,Churn
+-- FROM customer_churn
+-- WHERE Churn = 'Yes'
+-- AND Monthly_Charges > 1500
+-- ORDER BY Monthly_Charges DESC;
+-- Tenure Analysis
+-- SELECT
+-- Churn,
+-- ROUND(AVG(Tenure_Months),2) AS Average_Tenure
+-- FROM customer_churn
+-- GROUP BY Churn;
+-- Support Tickets Analysis
+-- SELECT Churn,
+-- ROUND(AVG(Support_Tickets),2) AS Average_Tickets
+-- FROM customer_churn
+-- GROUP BY Churn;
+--  Late Payment Analysis
+-- SELECT
+-- Churn,
+-- ROUND(AVG(Late_Payments_6M),2) AS Average_Late_Payments
+-- FROM customer_churn
+-- GROUP BY Churn;
+-- Auto Pay 
+
+-- SELECT
+-- Auto_Pay,
+-- COUNT(*) AS Total_Customers,
+-- SUM(Churn = 'Yes') AS Churned_Customers,
+-- ROUND(
+-- SUM(Churn = 'Yes') * 100.0 / COUNT(*), 2
+-- ) AS Churn_Rate
+-- FROM customer_churn
+-- GROUP BY Auto_Pay;
+
+-- Age-wise Churn
+-- SELECT
+-- CASE
+-- WHEN Age < 25 THEN '18-24'
+-- WHEN Age < 35 THEN '25-34'
+-- WHEN Age < 45 THEN '35-44'
+-- WHEN Age < 55 THEN '45-54'
+-- ELSE '55+'
+-- END AS Age_Group,
+-- COUNT(*) AS Total_Customers,
+-- SUM(Churn = 'Yes') AS Churned_Customers
+-- FROM customer_churn
+-- GROUP BY Age_Group
+-- ORDER BY Total_Customers DESC;
+-- SELECT payment_method , count(*) as_payments from customer_churn
+-- GROUP by payment_method;
+
